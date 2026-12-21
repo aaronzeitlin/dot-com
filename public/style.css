@@ -1,0 +1,91 @@
+body {
+  max-width: 42rem;
+  margin: 4rem auto;
+  padding: 0 1rem;
+  line-height: 1.5;
+}
+
+h1, h2 {
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+figure {
+  margin: 2rem 0;
+}
+
+video {
+  display: block;
+  width: min(100%, 24rem);
+  height: auto;
+  aspect-ratio: 4 / 5;
+  background: #131429;
+}
+
+figcaption {
+  margin-top: .6rem;
+}
+
+.pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  padding-block: 1.25rem;
+  border-block: 1px solid #ccc;
+}
+
+.pair p {
+  margin: .5rem 0 0;
+  font-size: 1.125rem;
+}
+
+.flow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  padding-block: 1.5rem;
+  border-block: 1px solid #ccc;
+  text-align: center;
+}
+
+.flow span {
+  flex: 1;
+}
+
+.flow small {
+  display: block;
+  font-family: monospace;
+}
+
+.pads {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: .4rem;
+  max-width: 24rem;
+}
+
+.pads button {
+  font: inherit;
+  color: inherit;
+  border: 1px solid #999;
+  background: white;
+  border-radius: .25rem;
+  padding: 0;
+  aspect-ratio: 1.1;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.pads button:active, .pads .playing {
+  background: #111;
+  color: white;
+}
+
+@media (max-width: 36rem) {
+  body { margin: 2rem auto; }
+  .pair { grid-template-columns: 1fr; }
+  .flow { flex-direction: column; }
+  .flow i { transform: rotate(90deg); }
+  .pads button { font-size: .9rem; }
+}

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How I built Civic Sound to follow local government records across five Washington cities.">
+  <title>Civic Sound — Aaron Zeitlin</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <main>
+    <a href="../">Aaron Zeitlin</a>
+    <h1>Civic Sound</h1>
+
+    <p>I wanted to know what was happening in Mukilteo without having to read every attachment to every city council agenda.</p>
+
+    <p>So I built <a href="https://mukilteosound.com/">Mukilteo Sound</a>. Now I have software that reads the attachments.</p>
+
+    <p>Take the parking situation on 47th Avenue West. The agenda called it a parking update. The interesting part was on the second page of a memo.</p>
+
+    <div class="pair">
+      <div>
+        <a href="https://mukilteo-wa.granicus.com/MetaViewer.php?view_id=4&amp;event_id=2013&amp;meta_id=86423#page=2">City engineer’s memo (PDF)</a>
+        <p>“staff recommend maintaining the existing roadway configuration while continuing to evaluate targeted adjustments”</p>
+      </div>
+      <div>
+        <a href="https://mukilteosound.com/analysis/mukilteo-council-to-hear-staff-recommendation-to-keep-47th-avenue-w-parking-layo-007be26d-c2e16d89">Mukilteo Sound</a>
+        <p>Mukilteo council to hear staff recommendation to keep 47th Avenue W parking layout</p>
+      </div>
+    </div>
+
+    <p>The word I care about here is <em>recommendation</em>. It would be very easy to tell everyone the parking layout was staying put. At the time of publication, we had evidence of what staff wanted. We had no record of a council decision.</p>
+
+    <h2>Under the hood</h2>
+
+    <p>Civic Sound saves a copy of each record, looks for changes, and gathers the supporting documents. I use AI to help evaluate the evidence and write the coverage. The system can publish a story, flag it for review or leave the record alone. That last option gets a lot of use.</p>
+
+    <p>I keep the source links with the story so you can check my work. The whole process runs before anyone opens the page.</p>
+
+    <p>The same code now powers local publications in <a href="https://mukilteosound.com/">Mukilteo</a>, <a href="https://bothellsound.com/">Bothell</a>, <a href="https://briersound.com/">Brier</a>, <a href="https://kenmoresound.com/">Kenmore</a> and <a href="https://marysvillesound.com/">Marysville</a>. Each city gets its own set of sources and editorial priorities.</p>
+
+    <p>There’s also a <a href="../ghost-town/">pixel art version of the newsroom</a>.</p>
+  </main>
+</body>
+</html>

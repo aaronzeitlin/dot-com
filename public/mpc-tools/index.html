@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Play the sixteen sounds I put together for Ghost Town and see how I build drum kits for my Akai MPC.">
+  <title>MPC Tools — Aaron Zeitlin</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../style.css">
+  <script src="pads.js" defer></script>
+</head>
+<body>
+  <main>
+    <a href="../">Aaron Zeitlin</a>
+    <h1>MPC Tools</h1>
+
+    <p>My Akai MPC has sixteen pads. I love playing them. I have considerably less enthusiasm for assigning samples to them one at a time.</p>
+
+    <p>So I wrote a tool that turns a folder of sounds and a list of pad assignments into a kit I can load on the MPC.</p>
+
+    <figure id="kit" hidden>
+      <div class="pads" role="group" aria-label="Ghost Town drum kit"></div>
+      <figcaption>These are the sounds from <a href="../ghost-town/">Ghost Town</a>. Try Dawn, then Harbor, Glass and Jetty.</figcaption>
+      <p role="status"></p>
+    </figure>
+
+    <h2>Starting with an empty kit</h2>
+
+    <p>The most useful file in this whole project is a blank drum program I saved on the MPC.</p>
+
+    <p>It’s an XML file. I change a handful of fields and preserve the settings I don’t understand. The tool checks the audio files, matches them to the pads, and packages everything together. If a sample is missing, the build stops before it writes a partial kit.</p>
+
+    <p>For the <a href="../ghost-town/">Ghost Town soundtrack</a>, I made the sounds in Python. I wrote a kick drum, a handful of chords and a few notes that sound good over all of them.</p>
+  </main>
+</body>
+</html>

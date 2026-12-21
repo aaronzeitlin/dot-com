@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A minute in Ghost Town, the playable interface I built for my home lab.">
+  <title>Ghost Town — Aaron Zeitlin</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <main>
+    <a href="../">Aaron Zeitlin</a>
+    <h1>Ghost Town</h1>
+
+    <p>I can check on my AI agents, walk over to the <a href="../civic-sound/">newsroom</a>, or open the fridge to see what we’re having for dinner.</p>
+
+    <figure>
+      <video controls playsinline preload="none" poster="cover.png" width="1080" height="1350" aria-label="A one-minute tour of Ghost Town with on-screen text and instrumental music">
+        <source src="tour.mp4" type="video/mp4">
+        <a href="tour.mp4">Download the one-minute tour</a>
+      </video>
+      <figcaption>I made the drum kit in this video with <a href="../mpc-tools/">another piece of software I wrote</a>.</figcaption>
+    </figure>
+
+    <details>
+      <summary>Read the tour</summary>
+      <p>A pixel art town shows which OpenClaw agents are busy. The newsroom leads to Mukilteo Sound. Across town, Gabby’s vintage department store connects to her Etsy, Pinterest and eBay shops.</p>
+      <p>Pocket ID handles sign-in. We each have a personal agent and a business agent, and we share a household agent. A Node.js API filters status information before React and PixiJS draw the town.</p>
+      <p>The tour shows how an agent can check grocery spending through an MCP connection to Monarch Money. Home Assistant runs the evening lights and manages the weekly menu. Two recipes call for five carrots between them. Potatoes are already in the pantry.</p>
+      <p>The TV has its own revocable, read-only access. In the studio, sixteen pads light up to the soundtrack. The Mukilteo ferry flashes along with the beat.</p>
+    </details>
+
+    <h2>While I’m away</h2>
+    <p>One of my favorite parts is coming back to find myself halfway down the street.</p>
+
+    <p>When I leave, the game saves where I was and when I left. When I come back, it works out where I’d be in my routine and draws the walk already in progress. The first time I move, I take over.</p>
+
+    <p>That little trick means the town can feel occupied all day without a server spending all day walking me around.</p>
+
+    <p><a href="../lab/">How the town connects to the lab</a></p>
+  </main>
+</body>
+</html>

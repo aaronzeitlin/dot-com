@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How the services in my home lab share just enough information to bring Ghost Town to life.">
+  <title>The Lab — Aaron Zeitlin</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <main>
+    <a href="../">Aaron Zeitlin</a>
+    <h1>The Lab</h1>
+
+    <p>I run a collection of servers at home. They handle everything from our grocery list to the <a href="../mpc-tools/">software I use to make music</a>.</p>
+
+    <p>One of the more interesting problems I’ve had to solve is what to show on the living room TV.</p>
+
+    <h2>How much does a sprite need to know?</h2>
+
+    <p>In <a href="../ghost-town/">Ghost Town</a>, I can see when an AI agent is busy. The sprite needs to know whether the agent is working. What we’re talking about is none of its business.</p>
+
+    <figure>
+      <div class="flow">
+        <span>OpenClaw<small>agent activity</small></span>
+        <i aria-hidden="true">→</i>
+        <span>Town server<small>filtered status</small></span>
+        <i aria-hidden="true">→</i>
+        <span>Living room TV<small>busy / idle</small></span>
+      </div>
+      <figcaption>The TV has its own identity. It can’t act on my behalf.</figcaption>
+    </figure>
+
+    <p>The server decides which signals the viewer can see before sending anything to the browser. Messages, prompts and private work stay out of the game.</p>
+
+    <p>I can revoke the TV’s read-only access without signing either of us out on our phones.</p>
+
+    <p>The same idea applies to buildings. We can both walk into Gabby’s department store. Only she gets the tools to run it.</p>
+
+    <p>I like that the security model has to make sense to someone walking through a door.</p>
+  </main>
+</body>
+</html>

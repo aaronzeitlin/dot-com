@@ -14,14 +14,6 @@ figure {
   margin: 2rem 0;
 }
 
-video {
-  display: block;
-  width: min(100%, 24rem);
-  height: auto;
-  aspect-ratio: 4 / 5;
-  background: #131429;
-}
-
 figcaption {
   margin-top: .6rem;
 }
